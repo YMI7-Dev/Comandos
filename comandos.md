@@ -53,3 +53,14 @@ para seremsalvos, precisa rodar o ``add``
 **VERDE** Quando os arquivos estão verdes, já foram preparados para serem salvos, proximo passo é rodar ``commit``
 
 
+```bash
+git remote add origin <URL>
+```
+
+```bash
+git push -u origin main
+```
+
+>Na primeira execução deve ser utilizado o push apresentado na pagina da web.
+
+
