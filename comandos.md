@@ -58,7 +58,7 @@ git remote add origin <URL>
 ```
 
 ```bash
-git push -u origin main
+git push
 ```
 
 >Na primeira execução deve ser utilizado o push apresentado na pagina da web.
