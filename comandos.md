@@ -63,4 +63,10 @@ git push
 
 >Na primeira execução deve ser utilizado o push apresentado na pagina da web.
 
+Para receber todas as alteraçoes feitas em outro computador que estão no GitHub para para p computador atual usamos o pull
+```bash
+git pull
+```
+
+
 
